@@ -4,6 +4,8 @@
 
 A Flutter plugin for **Android device performance classification**.
 
+[View on pub.dev](https://pub.dev/packages/anpec) · [Install](https://pub.dev/packages/anpec/install)
+
 ## Overview
 
 This plugin analyzes Android devices and classifies them into performance categories based on various hardware and software factors including:
